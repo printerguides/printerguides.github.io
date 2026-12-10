@@ -28,6 +28,7 @@ jobs:
           echo "Using $ZIP"
           mkdir _site
           unzip -q "$ZIP" -d _site
+          echo "google-site-verification: googlea687e0f2b59890f0.html" > _site/googlea687e0f2b59890f0.html
           ls _site | head
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
